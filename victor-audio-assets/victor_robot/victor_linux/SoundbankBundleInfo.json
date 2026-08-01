@@ -46,5 +46,11 @@
     "language": "English(US)",
     "path": "Missing_sfx.bnk",
     "soundbank_name": "Missing_sfx"
+  },
+  {
+    "bundle_name": "Cozmo_singing",
+    "language": "English(US)",
+    "path": "Cozmo_singing.bnk",
+    "soundbank_name": "Cozmo_singing"
   }
 ]

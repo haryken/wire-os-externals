@@ -2532,10 +2532,6 @@
     "length_ms": 5705
   },
   {
-    "name": "anim_petdetection_dog_02",
-    "length_ms": 13200
-  },
-  {
     "name": "anim_dizzy_reaction_soft_01",
     "length_ms": 5346
   },
@@ -4756,8 +4752,16 @@
     "length_ms": 3630
   },
   {
+    "name": "anim_cozmosings_getout_01",
+    "length_ms": 2145
+  },
+  {
     "name": "anim_weather_rain_01_temp_remap",
     "length_ms": 13200
+  },
+  {
+    "name": "anim_cozmosings_getin_03",
+    "length_ms": 5280
   },
   {
     "name": "playpenFailAnim",
@@ -4788,6 +4792,10 @@
     "length_ms": 0
   },
   {
+    "name": "anim_cozmosings_getin_01",
+    "length_ms": 8250
+  },
+  {
     "name": "anim_triple_backup",
     "length_ms": 1480
   },
@@ -4796,12 +4804,24 @@
     "length_ms": 14817
   },
   {
+    "name": "anim_cozmosings_100_song_01",
+    "length_ms": 9999
+  },
+  {
+    "name": "anim_petdetection_dog_02",
+    "length_ms": 13200
+  },
+  {
     "name": "anim_weather_cloud_01_temp_remap",
     "length_ms": 14850
   },
   {
     "name": "anim_pairing_icon_update",
     "length_ms": 0
+  },
+  {
+    "name": "anim_cozmosings_getin_02",
+    "length_ms": 5973
   },
   {
     "name": "anim_weather_stars_01_temp_remap",
@@ -4828,8 +4848,16 @@
     "length_ms": 0
   },
   {
+    "name": "anim_cozmosings_80_song_01",
+    "length_ms": 12375
+  },
+  {
     "name": "anim_pairing_icon_awaitingapp",
     "length_ms": 0
+  },
+  {
+    "name": "anim_cozmosings_120_song_01",
+    "length_ms": 8580
   },
   {
     "name": "anim_weather_cold_01_temp_remap",
