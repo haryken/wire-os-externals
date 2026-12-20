@@ -4764,6 +4764,10 @@
     "length_ms": 5280
   },
   {
+    "name": "anim_voice_hands_up_01",
+    "length_ms": 5000
+  },
+  {
     "name": "playpenFailAnim",
     "length_ms": 0
   },
@@ -4838,6 +4842,10 @@
   {
     "name": "anim_qa_firmwaremessaging_01",
     "length_ms": 4950
+  },
+  {
+    "name": "anim_voice_hands_up_lower_01",
+    "length_ms": 500
   },
   {
     "name": "anim_weather_sunny_01_temp_remap",
