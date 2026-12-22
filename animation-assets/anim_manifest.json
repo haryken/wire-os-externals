@@ -4874,5 +4874,9 @@
   {
     "name": "anim_weather_cold_01_temp_remap",
     "length_ms": 9900
+  },
+  {
+    "name": "anim_voice_merry_christmas_01",
+    "length_ms": 42400
   }
 ]
