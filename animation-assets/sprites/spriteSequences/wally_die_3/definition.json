@@ -1,0 +1,11 @@
+{
+  "loop": "hold",
+  "sequence": [
+    {
+      "segmentType": "straightThrough",
+      "fileList": [
+        "wally_die_3_000.png"
+      ]
+    }
+  ]
+}

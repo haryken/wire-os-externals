@@ -1,0 +1,22 @@
+{
+  "loop": "hold",
+  "sequence": [
+    {
+      "segmentType": "straightThrough",
+      "fileList": [
+        "wally_8ball_likely_000.png",
+        "wally_8ball_likely_001.png",
+        "wally_8ball_likely_002.png",
+        "wally_8ball_likely_003.png",
+        "wally_8ball_likely_004.png",
+        "wally_8ball_likely_005.png",
+        "wally_8ball_likely_006.png",
+        "wally_8ball_likely_007.png",
+        "wally_8ball_likely_008.png",
+        "wally_8ball_likely_009.png",
+        "wally_8ball_likely_010.png",
+        "wally_8ball_likely_011.png"
+      ]
+    }
+  ]
+}

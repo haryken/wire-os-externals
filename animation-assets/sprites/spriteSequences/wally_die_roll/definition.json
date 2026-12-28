@@ -1,0 +1,40 @@
+{
+  "loop": "hold",
+  "sequence": [
+    {
+      "segmentType": "straightThrough",
+      "fileList": [
+        "wally_die_roll_000.png",
+        "wally_die_roll_001.png",
+        "wally_die_roll_002.png",
+        "wally_die_roll_003.png",
+        "wally_die_roll_004.png",
+        "wally_die_roll_005.png",
+        "wally_die_roll_006.png",
+        "wally_die_roll_007.png",
+        "wally_die_roll_008.png",
+        "wally_die_roll_009.png",
+        "wally_die_roll_010.png",
+        "wally_die_roll_011.png",
+        "wally_die_roll_012.png",
+        "wally_die_roll_013.png",
+        "wally_die_roll_014.png",
+        "wally_die_roll_015.png",
+        "wally_die_roll_016.png",
+        "wally_die_roll_017.png",
+        "wally_die_roll_018.png",
+        "wally_die_roll_019.png",
+        "wally_die_roll_020.png",
+        "wally_die_roll_021.png",
+        "wally_die_roll_022.png",
+        "wally_die_roll_023.png",
+        "wally_die_roll_024.png",
+        "wally_die_roll_025.png",
+        "wally_die_roll_026.png",
+        "wally_die_roll_027.png",
+        "wally_die_roll_028.png",
+        "wally_die_roll_029.png"
+      ]
+    }
+  ]
+}

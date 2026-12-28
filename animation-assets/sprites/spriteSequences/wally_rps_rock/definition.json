@@ -1,0 +1,11 @@
+{
+  "loop": "hold",
+  "sequence": [
+    {
+      "segmentType": "straightThrough",
+      "fileList": [
+        "wally_rps_rock_000.png"
+      ]
+    }
+  ]
+}

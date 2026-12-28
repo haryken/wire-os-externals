@@ -1,0 +1,50 @@
+{
+  "loop": "hold",
+  "sequence": [
+    {
+      "segmentType": "straightThrough",
+      "fileList": [
+        "wally_coin_spin_000.png",
+        "wally_coin_spin_001.png",
+        "wally_coin_spin_002.png",
+        "wally_coin_spin_003.png",
+        "wally_coin_spin_004.png",
+        "wally_coin_spin_005.png",
+        "wally_coin_spin_006.png",
+        "wally_coin_spin_007.png",
+        "wally_coin_spin_008.png",
+        "wally_coin_spin_009.png",
+        "wally_coin_spin_010.png",
+        "wally_coin_spin_011.png",
+        "wally_coin_spin_012.png",
+        "wally_coin_spin_013.png",
+        "wally_coin_spin_014.png",
+        "wally_coin_spin_015.png",
+        "wally_coin_spin_016.png",
+        "wally_coin_spin_017.png",
+        "wally_coin_spin_018.png",
+        "wally_coin_spin_019.png",
+        "wally_coin_spin_020.png",
+        "wally_coin_spin_021.png",
+        "wally_coin_spin_022.png",
+        "wally_coin_spin_023.png",
+        "wally_coin_spin_024.png",
+        "wally_coin_spin_025.png",
+        "wally_coin_spin_026.png",
+        "wally_coin_spin_027.png",
+        "wally_coin_spin_028.png",
+        "wally_coin_spin_029.png",
+        "wally_coin_spin_030.png",
+        "wally_coin_spin_031.png",
+        "wally_coin_spin_032.png",
+        "wally_coin_spin_033.png",
+        "wally_coin_spin_034.png",
+        "wally_coin_spin_035.png",
+        "wally_coin_spin_036.png",
+        "wally_coin_spin_037.png",
+        "wally_coin_spin_038.png",
+        "wally_coin_spin_039.png"
+      ]
+    }
+  ]
+}

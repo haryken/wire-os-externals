@@ -52,5 +52,11 @@
     "language": "English(US)",
     "path": "Cozmo_singing.bnk",
     "soundbank_name": "Cozmo_singing"
+  },
+  {
+    "bundle_name": "Wally_Sounds",
+    "language": "SFX",
+    "path": "Wally_Sounds.bnk",
+    "soundbank_name": "Wally_Sounds"
   }
 ]
